@@ -1,0 +1,35 @@
+[
+  {
+    "tool_name": "calculate_downtime",
+    "status": "success",
+    "result": {
+      "hours": 5,
+      "cost_per_hour": 2000,
+      "total_cost": 10000,
+      "currency": "INR"
+    }
+  },
+  {
+    "tool_name": "estimate_repair_cost",
+    "status": "success",
+    "result": {
+      "parts_cost": 5000,
+      "labour_cost": 3000,
+      "total_repair_cost": 8000,
+      "currency": "INR"
+    }
+  },
+  {
+    "tool_name": "generate_summary",
+    "status": "success",
+    "result": {
+      "summary": "The pump stopped during operation. The technician replaced a damaged bearing and tested the machine successfully.",
+      "source_character_count": 116
+    }
+  },
+  {
+    "tool_name": null,
+    "status": "no_tool",
+    "message": "I can calculate downtime, estimate repair cost, or summarize a maintenance report. I will not call an unrelated tool."
+  }
+]
